@@ -49,3 +49,8 @@ Original Python and Pythonista experiments by Steven Townley, with AI-assisted a
 [MIT license](LICENSE) · [Handling private text](SECURITY.md) · [Changes](CHANGELOG.md)
 
 **Refund policy** — You can have every penny of the $0 back.
+
+
+## Seven additional research tools
+
+Explore the [research tools guide](research_tools/README.md) for embedding comparison, repeated runs, behavioral drift, tone indicators, output integrity, response timing, and audio-transcript alignment.
