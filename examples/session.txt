@@ -1,0 +1,4 @@
+[U] Can you explain attention weights?
+[M] Please paste the example.
+[U] Here are three rows of numbers.
+[M] The first two rows match.
