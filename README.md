@@ -6,6 +6,8 @@ Which paragraph looks most unusual to a computer? Read [ten short paragraphs](ex
 
 ![The paragraph heat map shows a large change at segment seven and a separate matrix of word pairs.](docs/preview.png)
 
+Explore the [AI Research Toolkit](https://github.com/HoglegRecipts/AI-Research-Toolkit) to record a run, compare two responses and inspect the underlying files.
+
 ## Run your first experiment
 
 With Python 3.11 or newer, open a terminal in this folder and run
