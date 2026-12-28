@@ -23,3 +23,8 @@ Run from the repository root. Each guide links directly to its source.
 | W12 | [audio_text_alignment](research_tools/audio_text_alignment.py) | How does an independent audio transcript align with a reference? |
 
 [Usage and interpretation guide](research_tools/README.md).
+
+
+## Recovered Library research tools
+
+See the [Library-derived tool guide](library_tools/README.md) and [publication crosswalk](LIBRARY_IMPORT.md) for additional scripts, historical variants, dependencies, and provenance.

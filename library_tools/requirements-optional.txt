@@ -1,0 +1,7 @@
+numpy
+matplotlib
+nltk
+networkx
+scikit-learn
+textstat
+summa

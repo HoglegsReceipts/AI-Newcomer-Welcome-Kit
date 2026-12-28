@@ -54,3 +54,8 @@ Original Python and Pythonista experiments by Steven Townley, with AI-assisted a
 ## Seven additional research tools
 
 Explore the [research tools guide](research_tools/README.md) for embedding comparison, repeated runs, behavioral drift, tone indicators, output integrity, response timing, and audio-transcript alignment.
+
+
+## Recovered Library research tools
+
+See the [Library-derived tool guide](library_tools/README.md) and [publication crosswalk](LIBRARY_IMPORT.md) for additional scripts, historical variants, dependencies, and provenance.
