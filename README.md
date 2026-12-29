@@ -44,7 +44,7 @@ Steven started experimenting with model responses on a phone. Learning what a sc
 
 [Start here](START_HERE.md) · [Five tools](SCRIPT_INDEX.md) · [Exercises](docs/lab.md) · [How the scores work](METHODOLOGY.md) · [Contribute](CONTRIBUTING.md)
 
-Original Python and Pythonista experiments by Steven Townley, with AI-assisted adaptation and documentation. The two maps come from Behavioral Cartography v0.2 and v0.3. The signal and timeline exercises adapt earlier scripts. The summary exercise is a new standard-library implementation of an earlier idea.
+Original Python and Pythonista experiments by Steven Townley, with ChatGPT (OpenAI) assistance in adapting, implementing, documenting and testing the tools. The two maps come from Behavioral Cartography v0.2 and v0.3. The signal and timeline exercises adapt earlier scripts. The summary exercise is a new standard-library implementation of an earlier idea.
 
 [MIT license](LICENSE) · [Handling private text](SECURITY.md) · [Changes](CHANGELOG.md)
 
