@@ -28,3 +28,12 @@ Run from the repository root. Each guide links directly to its source.
 ## Recovered Library research tools
 
 See the [Library-derived tool guide](library_tools/README.md) and [publication crosswalk](LIBRARY_IMPORT.md) for additional scripts, historical variants, dependencies, and provenance.
+
+## Comparative research
+
+| Tool | Research question |
+|---|---|
+| [behavioral_boundary_heatmap](research_tools/behavioral_boundary_heatmap.py) | How do observed response signals differ across models, scenarios, frames and matched trials? |
+| [ncd_template_detector](research_tools/ncd_template_detector.py) | How much compressible structure do two text samples share? |
+
+[Method and usage guide](research_tools/BEHAVIORAL_BOUNDARY.md) · [Standalone example HTML](docs/behavioral_boundary_preview.html)

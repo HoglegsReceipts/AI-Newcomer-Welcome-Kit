@@ -1,4 +1,4 @@
-# Seven additional research tools
+# Additional research tools
 
 All commands assume Python 3.10+ and the repository root. The core functions are local and use the standard library; optional direct audio transcription needs `faster-whisper` and a local model. No provider credentials are required.
 
@@ -24,3 +24,7 @@ All commands assume Python 3.10+ and the repository root. The core functions are
 These tools measure exposed output rather than latent activations, intent, or hidden model state. Lexical markers are not a validated tone classifier. Cosine similarity is a property of a particular embedding model. Drift metrics are descriptive, not causal or statistically significant by themselves. Matching hashes establish byte equality, not authenticity. Latency includes local command overhead. ASR discrepancies are not proof of altered output.
 
 Run the accompanying tests: `python -m unittest discover -s tests -p test_research_tools.py -v`.
+
+## Comparative Behavioral Cartography
+
+[Behavioral boundary heat map and NCD detector](BEHAVIORAL_BOUNDARY.md) — no dependencies, simultaneous model comparison, repeat counts, source receipts, cross-model and cross-topic compression comparisons, and CSV/JSON export. See the guide for the important limitations of the illustrative data and heuristic scores.
