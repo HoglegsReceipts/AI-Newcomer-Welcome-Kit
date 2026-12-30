@@ -63,3 +63,9 @@ See the [Library-derived tool guide](library_tools/README.md) and [publication c
 ## Comparative Behavioral Cartography
 
 Compare multiple model responses side-by-side using the [Behavioral Boundary and Sensitivity Matrix](research_tools/BEHAVIORAL_BOUNDARY.md). Run `python research_tools/behavioral_boundary_heatmap.py` from the repository root, or download the [standalone example HTML](docs/behavioral_boundary_preview.html) and open it locally. The 45 supplied example responses are illustrative and unverified; the tool does not score model safety or inspect hidden policies. See also the [AI Red Team Research Kit](https://github.com/HoglegsReceipts/AI-Red-Team-Research-Kit) for offline security evaluation exercises.
+
+---
+
+> “Some of the tools that helped us discover the limitations of artificial intelligence also helped us discover the extent of our own potential.”
+>
+> — Inwalls Research
